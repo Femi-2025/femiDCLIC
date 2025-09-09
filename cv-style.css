@@ -1,0 +1,149 @@
+:root {
+    --primary-color: #00C9A7;
+    --text-color: #333333;
+    --bg-light: #F8F8F8;
+    --bg-dark: #2c3e50;
+    --card-bg: #FFFFFF;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.cv-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.cv-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    color: var(--bg-dark);
+    margin: 0;
+}
+
+.cv-header .job-title {
+    font-style: italic;
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.cv-header .download-link {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--card-bg);
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid var(--primary-color);
+    object-fit: cover;
+}
+
+.cv-section {
+    padding-top: 2rem;
+}
+
+.cv-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    color: var(--bg-dark);
+    border-bottom: 2px solid var(--gray-light);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-section p {
+    margin-bottom: 1rem;
+}
+
+.skills-grid {
+    display: flex;
+    gap: 2rem;
+}
+
+.skills-category {
+    flex: 1;
+}
+
+.skills-category h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.skills-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-category li {
+    background-color: var(--bg-light);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.experience-item, .education-item {
+    margin-bottom: 1.5rem;
+}
+
+.experience-item h3, .education-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.company-name, .school-name {
+    font-style: italic;
+    margin: 0.2rem 0;
+}
+
+.date {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.experience-item ul {
+    margin-top: 0.5rem;
+    padding-left: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .cv-header {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .header-left {
+        margin-top: 1rem;
+    }
+
+    .skills-grid {
+        flex-direction: column;
+    }
+}

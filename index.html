@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="moudji.png">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <span class="name">Fèmi</span>
+            <ul>
+                <li><a href="#accueil" class="active">Accueil</a></li>
+                <li><a href="#propos">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero-section">
+            <img src="moudji.png" alt="Photo de profil de Fèmi">
+            <div class="hero-content">
+                <h1>Je suis Fèmi.</h1>
+                <h2>Je crée des présentations dynamiques et j'analyse des données.</h2>
+                <a href="#projets" class="btn">Voir mes projets</a>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h1>Mon Portfolio</h1>
+            <div class="projets-grid">
+                <article class="projet-card">
+                    <h3>Présentation pour un rapport d'activité (Canva)</h3>
+                    <p>Transformation de données brutes en une présentation visuellement attrayante et facile à comprendre.</p>
+                    <div class="tags">
+                        <span>#Design</span>
+                        <span>#Canva</span>
+                        <span>#PowerPoint</span>
+                    </div>
+                    <a href="canva.png" class="btn btn-secondary" target="_blank">Voir</a>
+                </article>
+                <article class="projet-card">
+                    <h3>Présentation pour une réunion de stratégie (PowerPoint)</h3>
+                    <p>Conception d'un support visuel pour une réunion de direction, avec un design minimaliste.</p>
+                    <div class="tags">
+                        <span>#PowerPoint</span>
+                        <span>#Storytelling</span>
+                        <span>#Design</span>
+                    </div>
+                    <a href="powerpoint.png" class="btn btn-secondary" target="_blank">Voir</a>
+                </article>
+                <article class="projet-card">
+                    <h3>Analyse des données clients (Excel & R)</h3>
+                    <p>Analyse complète des données clients pour identifier les tendances de consommation et recommander des stratégies.</p>
+                    <div class="tags">
+                        <span>#Analyse</span>
+                        <span>#Excel</span>
+                        <span>#R</span>
+                    </div>
+                    <a href="analyse.jpg" class="btn btn-secondary" target="_blank">Voir</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="propos">
+            <h1>À propos</h1>
+            <div class="about-content-with-image">
+                <div class="about-text">
+                    <p>Je suis passionnée par l'art de donner vie aux données. Mon parcours m'a amené à combiner le design et l'analyse pour créer des solutions qui non seulement sont belles, mais aussi efficaces. J'ai commencé par mon mémoire, et j'ai rapidement réalisé à quel point une présentation bien conçue ou une analyse de données claire peut faire la différence.</p>
+                    <a href="cv.html" class="btn" target="_blank">Télécharger mon CV</a>
+                </div>
+                <div class="about-image">
+                    <img src="prop.png" alt="Image de Fèmi travaillant">
+                </div>
+            </div>
+        </section>
+
+        <section id="competences">
+            <h1>Mes Compétences</h1>
+            <div class="competences-grid">
+                <div class="competences-card">
+                    <h2>Soft Skills</h2>
+                    <div class="skill-item">
+                        <span>Communication</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Pensée critique</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Créativité</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="competences-card">
+                    <h2>Hard Skills</h2>
+                    <div class="skill-item">
+                        <span>HTML</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CSS</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h1>Contact</h1>
+            <div class="contact-content">
+                <p>Vous avez un projet en tête ?</p>
+                <p class="cta">N'hésitez pas à me contacter</p>
+                <form action="#">
+                    <div class="form-group">
+                        <label for="prenom">Votre prénom</label>
+                        <input type="text" id="prenom" name="prenom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nom">Votre nom</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sujet">Votre sujet</label>
+                        <input type="text" id="sujet" name="sujet">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Votre message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed by Fèmi with HTML, CSS & JS</p>
+        <p>Tous droits réservés © 2025</p>
+    </footer>
+
+</body>
+</html>
